@@ -29,4 +29,4 @@ def emotion_detector(text_to_analyse):
     return desired_object
 
 if __name__ == "__main__":
-    print(emotion_detector("I hate working long hours"))
+    print(emotion_detector(""))
